@@ -16,7 +16,17 @@ This is intentionally a results-only release. Implementation details are withhel
 - **Conservative:** the more stringently validated population for higher-confidence inspection.
 - **Broad N:** the complete relaxed neighboring-event population. Each retained relation is supported at at least two stations, has a displayed median similarity of at least `0.50`, and has no more than `1.0 s` of inter-station timing spread. This tier can include nearby earthquakes whose waveforms are similar but are not strict repeaters.
 
-These names describe result populations, not machine-learning classes. The displayed similarity score is a validation summary; its implementation and the discovery-stage representation are not disclosed here.
+These names describe result populations, not machine-learning classes. Broad N now displays two separate quantities: the discovery-stage similarity used to rank the community, and a post-alignment waveform CC computed after residual alignment against the fixed-UTC traces. Their implementation and the discovery-stage representation are not disclosed here.
+
+## Broad N waveform alignment
+
+Broad N release `v2` checks the actual station waveforms after discovery. For each non-anchor event, local residual-lag evidence is estimated at every available station and reduced to one robust event-level consensus shift. That same shift is applied at all five stations; traces are never independently shifted station by station.
+
+- 10,435 / 21,120 Broad N families have waveform-consensus support for every displayed member.
+- 43,508 / 69,464 non-anchor memberships have a reliable residual shift supported by at least two stations.
+- The median family-level post-alignment high-energy CC is `0.898` across the complete Broad N population.
+
+Members that do not pass the shared-shift check retain the original graph shift and are visibly labelled `graph shift only`. A high discovery similarity is therefore no longer presented as proof that the fixed-UTC waveforms have been successfully aligned.
 
 Broad N entries are labeled `N only`, `also R`, and/or `also strong` according to whether at least two of their events also occur together in an exploratory or conservative family. Broad N is browser-only: its fixed-UTC waveforms are loaded on demand from the companion [waveform-data repository](https://github.com/Gemini-lv/parkfield-family-atlas-waveforms), and no Broad N PDFs are published.
 
