@@ -9,7 +9,7 @@ import {clearLoadingElement, startLoadingTimer} from './loading-ui.js';
 const state = {...parseUrlState(), page:0, aligned:true, scaling:'trace', visibleEvents:null, zoom:{minimum:-10,maximum:35}};
 const pageSize=50; let datasets={weak:[],strong:[]}; let currentTraces=[];
 const datasetLoads={};
-const indexPaths={weak:'data/weak-index-v1.json.gz',strong:'data/strong-index-v1.json.gz'};
+const indexPaths={weak:'data/weak-index-v1.json.gz?v=2',strong:'data/strong-index-v1.json.gz?v=2'};
 const $=selector=>document.querySelector(selector);
 const controls={text:$('#text-filter'),eventId:$('#event-filter'),date:$('#date-filter'),minimumScore:$('#similarity-filter'),minimumEvents:$('#size-filter'),minimumStations:$('#station-filter'),gaps:$('#gaps-filter'),sort:$('#sort-filter')};
 let stopGlobalLoading=null,stopWaveformLoading=null,selectionSerial=0;
@@ -24,7 +24,7 @@ async function initialise(){
   let summary;
   try {
     [summary]=await Promise.all([
-      loadJsonAsset('data/atlas-summary.json'),
+      loadJsonAsset('data/atlas-summary.json?v=2'),
       ensureDataset(state.constraint),
     ]);
   } catch(error) {
