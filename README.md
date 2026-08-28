@@ -14,8 +14,11 @@ This is intentionally a results-only release. Implementation details are withhel
 
 - **Exploratory:** the higher-recall population for broad visual inspection.
 - **Conservative:** the more stringently validated population for higher-confidence inspection.
+- **Broad N:** the complete relaxed neighboring-event population. Each retained relation is supported at at least two stations, has a displayed median similarity of at least `0.50`, and has no more than `1.0 s` of inter-station timing spread. This tier can include nearby earthquakes whose waveforms are similar but are not strict repeaters.
 
 These names describe result populations, not machine-learning classes. The displayed similarity score is a validation summary; its implementation and the discovery-stage representation are not disclosed here.
+
+Broad N entries are labeled `N only`, `also R`, and/or `also strong` according to whether at least two of their events also occur together in an exploratory or conservative family. Broad N is browser-only: its fixed-UTC waveforms are loaded on demand from the companion [waveform-data repository](https://github.com/Gemini-lv/parkfield-family-atlas-waveforms), and no Broad N PDFs are published.
 
 ## Catalog annotations
 

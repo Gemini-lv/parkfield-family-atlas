@@ -29,7 +29,7 @@ export function decodeFamilyIndex(payload, constraint) {
       familyId, waveformFamilyId, sourceFamilyId, rank, anchorEventId,
       eventCount, similarityScore, firstTimeMs, lastTimeMs, stationBits,
       eventIds, shifts, missingTraceCount, shardIndex, pdfIndex, pdfPage,
-      catalogEvidence,
+      catalogEvidence, populationEvidence,
     ] = row;
     return {
       familyId, waveformFamilyId, sourceFamilyId, constraint, rank,
@@ -41,9 +41,10 @@ export function decodeFamilyIndex(payload, constraint) {
       shiftsByEvent: Object.fromEntries(eventIds.map((eventId, index) => [String(eventId), shifts[index]])),
       missingTraceCount,
       shard: payload.shards[shardIndex],
-      pdfUrl: payload.pdf[pdfIndex],
-      pdfPage,
+      pdfUrl: Number(pdfIndex) >= 0 ? (payload.pdf[pdfIndex] ?? null) : null,
+      pdfPage: pdfPage ?? null,
       catalogEvidence: catalogEvidence ?? {fullCatalogEventCount:0,repeaterCatalogEventCount:0,reportedRepeaterFamilies:[],events:{}},
+      populationEvidence: populationEvidence ?? {alsoR:false,alsoStrong:false},
     };
   });
 }

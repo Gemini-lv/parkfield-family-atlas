@@ -1,7 +1,8 @@
 export function parseUrlState(url = new URL(globalThis.location?.href ?? 'https://example.invalid/')) {
   const params = url.searchParams;
+  const requestedConstraint = params.get('constraint');
   return {
-    constraint: params.get('constraint') === 'strong' ? 'strong' : 'weak',
+    constraint: ['weak', 'strong', 'broad'].includes(requestedConstraint) ? requestedConstraint : 'weak',
     family: params.get('family') ?? '',
     text: params.get('q') ?? '',
     eventId: params.get('event') ?? '',

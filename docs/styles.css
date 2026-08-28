@@ -58,6 +58,9 @@ tbody tr:hover, tbody tr.selected { background: #e7f0f2; }
 .constraint small { display: block; color: var(--muted); font-size: .67rem; font-weight: 500; margin-top: 2px; }
 .constraint.active { border-color: var(--blue); background: var(--blue2); color: var(--blue); }
 .constraint[data-constraint=strong].active { border-color: var(--red); background: var(--red2); color: var(--red); }
+.constraint[data-constraint=broad].active { border-color: #8a5a13; background: #fff6df; color: #70460d; }
+.population-badges { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+.population-badges span { display: inline-block; padding: 1px 6px; border: 1px solid #b78a4f; border-radius: 999px; background: #fff7e7; color: #724814; font-size: .68rem; font-weight: 750; line-height: 1.35; }
 
 button, input, select { font: inherit; }
 button { cursor: pointer; }

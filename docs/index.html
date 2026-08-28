@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Search and inspect ten years of cross-station Parkfield repeating and neighboring earthquake families with real aligned waveforms.">
   <meta property="og:title" content="Parkfield Family Atlas">
-  <meta property="og:description" content="A ten-year visual atlas of exploratory and conservatively validated cross-station waveform families.">
+  <meta property="og:description" content="A ten-year visual atlas of broad, exploratory, and conservatively validated cross-station waveform families.">
   <title>Parkfield Family Atlas</title>
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
   <link rel="stylesheet" href="catalog-evidence.css?v=1">
   <link rel="stylesheet" href="loading.css?v=1">
 </head>
@@ -39,6 +39,7 @@
           <div class="constraint-switch" role="group" aria-label="Constraint population">
             <button class="constraint active" data-constraint="weak">Exploratory <small>higher-recall result population</small></button>
             <button class="constraint" data-constraint="strong">Conservative <small>more stringently validated population</small></button>
+            <button class="constraint" data-constraint="broad">Broad N <small>two-station neighboring communities</small></button>
           </div>
           <div class="filter-grid">
             <label>Family / source ID<input id="text-filter" type="search" placeholder="W001234 or F3154"></label>
@@ -64,6 +65,6 @@
     </section>
   </main>
   <footer><p><strong>This is a results-only release.</strong> The workflow is deterministic and catalog-independent; it is not a conventional machine-learning model, is not supervised learning, and does not use neural-network classification. Catalog labels are post-detection validation metadata. Missing panels mean missing or partial continuous data at that fixed UTC.</p></footer>
-  <script type="module" src="js/app.js?v=5"></script>
+  <script type="module" src="js/app.js?v=6"></script>
 </body>
 </html>

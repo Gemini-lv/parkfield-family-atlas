@@ -2,10 +2,16 @@
   "format": "parkfield-family-atlas-results-v1",
   "weakFamilyCount": 13269,
   "strongFamilyCount": 14999,
-  "eventCount": 43520,
+  "broadCommunityCount": 21120,
+  "broadMembershipCount": 90584,
+  "broadNOnlyCount": 10815,
+  "broadAlsoRCount": 10305,
+  "broadAlsoStrongCount": 9293,
+  "eventCount": 90584,
   "stationCount": 5,
   "sampleRateHz": 20,
   "traceSeconds": 45,
   "weakDescription": "Higher-recall exploratory result population.",
-  "strongDescription": "More stringently validated conservative result population."
+  "strongDescription": "More stringently validated conservative result population.",
+  "broadDescription": "Complete relaxed two-station neighboring-event population; browser waveforms only."
 }
