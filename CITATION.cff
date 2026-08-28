@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use the Parkfield Family Atlas, please cite this software and dataset."
+title: "Parkfield Family Atlas"
+type: dataset
+version: 1.0.0
+date-released: 2026-08-27
+authors:
+  - family-names: "Lv"
+    given-names: "Gemini"
+repository-code: "https://github.com/Gemini-lv/parkfield-family-atlas"
+url: "https://gemini-lv.github.io/parkfield-family-atlas/"
+license: MIT

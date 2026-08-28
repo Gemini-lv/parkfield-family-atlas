@@ -1,0 +1,1066 @@
+[
+  {
+    "filename": "weak-ranks-000001-000100.bin.gz",
+    "family_count": 100,
+    "trace_count": 1070,
+    "sample_count": 875700,
+    "uncompressed_bytes": 2090582,
+    "compressed_bytes": 1528131
+  },
+  {
+    "filename": "weak-ranks-000101-000200.bin.gz",
+    "family_count": 100,
+    "trace_count": 1145,
+    "sample_count": 937800,
+    "uncompressed_bytes": 2237302,
+    "compressed_bytes": 1755414
+  },
+  {
+    "filename": "weak-ranks-000201-000300.bin.gz",
+    "family_count": 100,
+    "trace_count": 1170,
+    "sample_count": 970200,
+    "uncompressed_bytes": 2310526,
+    "compressed_bytes": 1815133
+  },
+  {
+    "filename": "weak-ranks-000301-000400.bin.gz",
+    "family_count": 100,
+    "trace_count": 1735,
+    "sample_count": 1462500,
+    "uncompressed_bytes": 3471920,
+    "compressed_bytes": 2715435
+  },
+  {
+    "filename": "weak-ranks-000401-000500.bin.gz",
+    "family_count": 100,
+    "trace_count": 1485,
+    "sample_count": 1209600,
+    "uncompressed_bytes": 2885504,
+    "compressed_bytes": 2266617
+  },
+  {
+    "filename": "weak-ranks-000501-000600.bin.gz",
+    "family_count": 100,
+    "trace_count": 1665,
+    "sample_count": 1381500,
+    "uncompressed_bytes": 3286578,
+    "compressed_bytes": 2583451
+  },
+  {
+    "filename": "weak-ranks-000601-000700.bin.gz",
+    "family_count": 100,
+    "trace_count": 2420,
+    "sample_count": 2007900,
+    "uncompressed_bytes": 4773400,
+    "compressed_bytes": 3725044
+  },
+  {
+    "filename": "weak-ranks-000701-000800.bin.gz",
+    "family_count": 100,
+    "trace_count": 2220,
+    "sample_count": 1872900,
+    "uncompressed_bytes": 4443494,
+    "compressed_bytes": 3467860
+  },
+  {
+    "filename": "weak-ranks-000801-000900.bin.gz",
+    "family_count": 100,
+    "trace_count": 2110,
+    "sample_count": 1772100,
+    "uncompressed_bytes": 4207392,
+    "compressed_bytes": 3302253
+  },
+  {
+    "filename": "weak-ranks-000901-001000.bin.gz",
+    "family_count": 100,
+    "trace_count": 2040,
+    "sample_count": 1742400,
+    "uncompressed_bytes": 4128336,
+    "compressed_bytes": 3248533
+  },
+  {
+    "filename": "weak-ranks-001001-001100.bin.gz",
+    "family_count": 100,
+    "trace_count": 2575,
+    "sample_count": 2166300,
+    "uncompressed_bytes": 5140550,
+    "compressed_bytes": 4030531
+  },
+  {
+    "filename": "weak-ranks-001101-001200.bin.gz",
+    "family_count": 100,
+    "trace_count": 2775,
+    "sample_count": 2360700,
+    "uncompressed_bytes": 5593332,
+    "compressed_bytes": 4369234
+  },
+  {
+    "filename": "weak-ranks-001201-001300.bin.gz",
+    "family_count": 100,
+    "trace_count": 2565,
+    "sample_count": 2159100,
+    "uncompressed_bytes": 5123238,
+    "compressed_bytes": 4017005
+  },
+  {
+    "filename": "weak-ranks-001301-001400.bin.gz",
+    "family_count": 100,
+    "trace_count": 2335,
+    "sample_count": 1959300,
+    "uncompressed_bytes": 4651826,
+    "compressed_bytes": 3677341
+  },
+  {
+    "filename": "weak-ranks-001401-001500.bin.gz",
+    "family_count": 100,
+    "trace_count": 2310,
+    "sample_count": 1960200,
+    "uncompressed_bytes": 4647216,
+    "compressed_bytes": 3666721
+  },
+  {
+    "filename": "weak-ranks-001501-001600.bin.gz",
+    "family_count": 100,
+    "trace_count": 2030,
+    "sample_count": 1711800,
+    "uncompressed_bytes": 4062650,
+    "compressed_bytes": 3198755
+  },
+  {
+    "filename": "weak-ranks-001601-001700.bin.gz",
+    "family_count": 100,
+    "trace_count": 2140,
+    "sample_count": 1783800,
+    "uncompressed_bytes": 4239350,
+    "compressed_bytes": 3366090
+  },
+  {
+    "filename": "weak-ranks-001701-001800.bin.gz",
+    "family_count": 100,
+    "trace_count": 2015,
+    "sample_count": 1692900,
+    "uncompressed_bytes": 4019708,
+    "compressed_bytes": 3179543
+  },
+  {
+    "filename": "weak-ranks-001801-001900.bin.gz",
+    "family_count": 100,
+    "trace_count": 2065,
+    "sample_count": 1710900,
+    "uncompressed_bytes": 4069488,
+    "compressed_bytes": 3218029
+  },
+  {
+    "filename": "weak-ranks-001901-002000.bin.gz",
+    "family_count": 100,
+    "trace_count": 1935,
+    "sample_count": 1627200,
+    "uncompressed_bytes": 3863718,
+    "compressed_bytes": 3055592
+  },
+  {
+    "filename": "weak-ranks-002001-002100.bin.gz",
+    "family_count": 100,
+    "trace_count": 2395,
+    "sample_count": 2039400,
+    "uncompressed_bytes": 4833008,
+    "compressed_bytes": 3823709
+  },
+  {
+    "filename": "weak-ranks-002101-002200.bin.gz",
+    "family_count": 100,
+    "trace_count": 2370,
+    "sample_count": 1998900,
+    "uncompressed_bytes": 4743076,
+    "compressed_bytes": 3744793
+  },
+  {
+    "filename": "weak-ranks-002201-002300.bin.gz",
+    "family_count": 100,
+    "trace_count": 2045,
+    "sample_count": 1709100,
+    "uncompressed_bytes": 4060818,
+    "compressed_bytes": 3209437
+  },
+  {
+    "filename": "weak-ranks-002301-002400.bin.gz",
+    "family_count": 100,
+    "trace_count": 2060,
+    "sample_count": 1739700,
+    "uncompressed_bytes": 4128394,
+    "compressed_bytes": 3291955
+  },
+  {
+    "filename": "weak-ranks-002401-002500.bin.gz",
+    "family_count": 100,
+    "trace_count": 2190,
+    "sample_count": 1849500,
+    "uncompressed_bytes": 4388212,
+    "compressed_bytes": 3507234
+  },
+  {
+    "filename": "weak-ranks-002501-002600.bin.gz",
+    "family_count": 100,
+    "trace_count": 2060,
+    "sample_count": 1741500,
+    "uncompressed_bytes": 4132066,
+    "compressed_bytes": 3280659
+  },
+  {
+    "filename": "weak-ranks-002601-002700.bin.gz",
+    "family_count": 100,
+    "trace_count": 2515,
+    "sample_count": 2136600,
+    "uncompressed_bytes": 5064674,
+    "compressed_bytes": 4043350
+  },
+  {
+    "filename": "weak-ranks-002701-002800.bin.gz",
+    "family_count": 100,
+    "trace_count": 2175,
+    "sample_count": 1842300,
+    "uncompressed_bytes": 4369534,
+    "compressed_bytes": 3483082
+  },
+  {
+    "filename": "weak-ranks-002801-002900.bin.gz",
+    "family_count": 100,
+    "trace_count": 2450,
+    "sample_count": 2058300,
+    "uncompressed_bytes": 4885994,
+    "compressed_bytes": 3891548
+  },
+  {
+    "filename": "weak-ranks-002901-003000.bin.gz",
+    "family_count": 100,
+    "trace_count": 2110,
+    "sample_count": 1743300,
+    "uncompressed_bytes": 4148730,
+    "compressed_bytes": 3318484
+  },
+  {
+    "filename": "weak-ranks-003001-003100.bin.gz",
+    "family_count": 100,
+    "trace_count": 1960,
+    "sample_count": 1645200,
+    "uncompressed_bytes": 3907376,
+    "compressed_bytes": 3110209
+  },
+  {
+    "filename": "weak-ranks-003101-003200.bin.gz",
+    "family_count": 100,
+    "trace_count": 2290,
+    "sample_count": 1944000,
+    "uncompressed_bytes": 4608970,
+    "compressed_bytes": 3670295
+  },
+  {
+    "filename": "weak-ranks-003201-003300.bin.gz",
+    "family_count": 100,
+    "trace_count": 1935,
+    "sample_count": 1623600,
+    "uncompressed_bytes": 3856388,
+    "compressed_bytes": 3082533
+  },
+  {
+    "filename": "weak-ranks-003301-003400.bin.gz",
+    "family_count": 100,
+    "trace_count": 2155,
+    "sample_count": 1839600,
+    "uncompressed_bytes": 4358940,
+    "compressed_bytes": 3506398
+  },
+  {
+    "filename": "weak-ranks-003401-003500.bin.gz",
+    "family_count": 100,
+    "trace_count": 1930,
+    "sample_count": 1638000,
+    "uncompressed_bytes": 3885188,
+    "compressed_bytes": 3112935
+  },
+  {
+    "filename": "weak-ranks-003501-003600.bin.gz",
+    "family_count": 100,
+    "trace_count": 2465,
+    "sample_count": 2078100,
+    "uncompressed_bytes": 4930654,
+    "compressed_bytes": 3926291
+  },
+  {
+    "filename": "weak-ranks-003601-003700.bin.gz",
+    "family_count": 100,
+    "trace_count": 2535,
+    "sample_count": 2154600,
+    "uncompressed_bytes": 5106890,
+    "compressed_bytes": 4054024
+  },
+  {
+    "filename": "weak-ranks-003701-003800.bin.gz",
+    "family_count": 100,
+    "trace_count": 2070,
+    "sample_count": 1749600,
+    "uncompressed_bytes": 4151008,
+    "compressed_bytes": 3316391
+  },
+  {
+    "filename": "weak-ranks-003801-003900.bin.gz",
+    "family_count": 100,
+    "trace_count": 1885,
+    "sample_count": 1578600,
+    "uncompressed_bytes": 3750862,
+    "compressed_bytes": 2992725
+  },
+  {
+    "filename": "weak-ranks-003901-004000.bin.gz",
+    "family_count": 100,
+    "trace_count": 2210,
+    "sample_count": 1896300,
+    "uncompressed_bytes": 4490336,
+    "compressed_bytes": 3604802
+  },
+  {
+    "filename": "weak-ranks-004001-004100.bin.gz",
+    "family_count": 100,
+    "trace_count": 1690,
+    "sample_count": 1434600,
+    "uncompressed_bytes": 3403302,
+    "compressed_bytes": 2729788
+  },
+  {
+    "filename": "weak-ranks-004101-004200.bin.gz",
+    "family_count": 100,
+    "trace_count": 1925,
+    "sample_count": 1602000,
+    "uncompressed_bytes": 3809154,
+    "compressed_bytes": 3047624
+  },
+  {
+    "filename": "weak-ranks-004201-004300.bin.gz",
+    "family_count": 100,
+    "trace_count": 2075,
+    "sample_count": 1762200,
+    "uncompressed_bytes": 4178802,
+    "compressed_bytes": 3361547
+  },
+  {
+    "filename": "weak-ranks-004301-004400.bin.gz",
+    "family_count": 100,
+    "trace_count": 1770,
+    "sample_count": 1510200,
+    "uncompressed_bytes": 3580016,
+    "compressed_bytes": 2862668
+  },
+  {
+    "filename": "weak-ranks-004401-004500.bin.gz",
+    "family_count": 100,
+    "trace_count": 1960,
+    "sample_count": 1664100,
+    "uncompressed_bytes": 3946756,
+    "compressed_bytes": 3163286
+  },
+  {
+    "filename": "weak-ranks-004501-004600.bin.gz",
+    "family_count": 100,
+    "trace_count": 1890,
+    "sample_count": 1607400,
+    "uncompressed_bytes": 3811698,
+    "compressed_bytes": 3054447
+  },
+  {
+    "filename": "weak-ranks-004601-004700.bin.gz",
+    "family_count": 100,
+    "trace_count": 2185,
+    "sample_count": 1851300,
+    "uncompressed_bytes": 4390882,
+    "compressed_bytes": 3505962
+  },
+  {
+    "filename": "weak-ranks-004701-004800.bin.gz",
+    "family_count": 100,
+    "trace_count": 2180,
+    "sample_count": 1852200,
+    "uncompressed_bytes": 4391196,
+    "compressed_bytes": 3517823
+  },
+  {
+    "filename": "weak-ranks-004801-004900.bin.gz",
+    "family_count": 100,
+    "trace_count": 1995,
+    "sample_count": 1705500,
+    "uncompressed_bytes": 4041140,
+    "compressed_bytes": 3256761
+  },
+  {
+    "filename": "weak-ranks-004901-005000.bin.gz",
+    "family_count": 100,
+    "trace_count": 1730,
+    "sample_count": 1456200,
+    "uncompressed_bytes": 3458190,
+    "compressed_bytes": 2770066
+  },
+  {
+    "filename": "weak-ranks-005001-005100.bin.gz",
+    "family_count": 100,
+    "trace_count": 2030,
+    "sample_count": 1729800,
+    "uncompressed_bytes": 4100230,
+    "compressed_bytes": 3288807
+  },
+  {
+    "filename": "weak-ranks-005101-005200.bin.gz",
+    "family_count": 100,
+    "trace_count": 1975,
+    "sample_count": 1660500,
+    "uncompressed_bytes": 3942992,
+    "compressed_bytes": 3152939
+  },
+  {
+    "filename": "weak-ranks-005201-005300.bin.gz",
+    "family_count": 100,
+    "trace_count": 1885,
+    "sample_count": 1596600,
+    "uncompressed_bytes": 3787966,
+    "compressed_bytes": 3027896
+  },
+  {
+    "filename": "weak-ranks-005301-005400.bin.gz",
+    "family_count": 100,
+    "trace_count": 2000,
+    "sample_count": 1708200,
+    "uncompressed_bytes": 4048152,
+    "compressed_bytes": 3255457
+  },
+  {
+    "filename": "weak-ranks-005401-005500.bin.gz",
+    "family_count": 100,
+    "trace_count": 1575,
+    "sample_count": 1343700,
+    "uncompressed_bytes": 3186220,
+    "compressed_bytes": 2554515
+  },
+  {
+    "filename": "weak-ranks-005501-005600.bin.gz",
+    "family_count": 100,
+    "trace_count": 2005,
+    "sample_count": 1694700,
+    "uncompressed_bytes": 4021680,
+    "compressed_bytes": 3243151
+  },
+  {
+    "filename": "weak-ranks-005601-005700.bin.gz",
+    "family_count": 100,
+    "trace_count": 1735,
+    "sample_count": 1462500,
+    "uncompressed_bytes": 3472480,
+    "compressed_bytes": 2775800
+  },
+  {
+    "filename": "weak-ranks-005701-005800.bin.gz",
+    "family_count": 100,
+    "trace_count": 1670,
+    "sample_count": 1418400,
+    "uncompressed_bytes": 3365202,
+    "compressed_bytes": 2695313
+  },
+  {
+    "filename": "weak-ranks-005801-005900.bin.gz",
+    "family_count": 100,
+    "trace_count": 1735,
+    "sample_count": 1458000,
+    "uncompressed_bytes": 3463084,
+    "compressed_bytes": 2784602
+  },
+  {
+    "filename": "weak-ranks-005901-006000.bin.gz",
+    "family_count": 100,
+    "trace_count": 1780,
+    "sample_count": 1480500,
+    "uncompressed_bytes": 3521020,
+    "compressed_bytes": 2817206
+  },
+  {
+    "filename": "weak-ranks-006001-006100.bin.gz",
+    "family_count": 100,
+    "trace_count": 1655,
+    "sample_count": 1425600,
+    "uncompressed_bytes": 3376076,
+    "compressed_bytes": 2724127
+  },
+  {
+    "filename": "weak-ranks-006101-006200.bin.gz",
+    "family_count": 100,
+    "trace_count": 1545,
+    "sample_count": 1289700,
+    "uncompressed_bytes": 3067170,
+    "compressed_bytes": 2471923
+  },
+  {
+    "filename": "weak-ranks-006201-006300.bin.gz",
+    "family_count": 100,
+    "trace_count": 1830,
+    "sample_count": 1559700,
+    "uncompressed_bytes": 3697824,
+    "compressed_bytes": 2984759
+  },
+  {
+    "filename": "weak-ranks-006301-006400.bin.gz",
+    "family_count": 100,
+    "trace_count": 1805,
+    "sample_count": 1535400,
+    "uncompressed_bytes": 3641182,
+    "compressed_bytes": 2940480
+  },
+  {
+    "filename": "weak-ranks-006401-006500.bin.gz",
+    "family_count": 100,
+    "trace_count": 1535,
+    "sample_count": 1309500,
+    "uncompressed_bytes": 3105254,
+    "compressed_bytes": 2513606
+  },
+  {
+    "filename": "weak-ranks-006501-006600.bin.gz",
+    "family_count": 100,
+    "trace_count": 1785,
+    "sample_count": 1506600,
+    "uncompressed_bytes": 3576322,
+    "compressed_bytes": 2877902
+  },
+  {
+    "filename": "weak-ranks-006601-006700.bin.gz",
+    "family_count": 100,
+    "trace_count": 1710,
+    "sample_count": 1459800,
+    "uncompressed_bytes": 3461106,
+    "compressed_bytes": 2781187
+  },
+  {
+    "filename": "weak-ranks-006701-006800.bin.gz",
+    "family_count": 100,
+    "trace_count": 1920,
+    "sample_count": 1644300,
+    "uncompressed_bytes": 3895838,
+    "compressed_bytes": 3154770
+  },
+  {
+    "filename": "weak-ranks-006801-006900.bin.gz",
+    "family_count": 100,
+    "trace_count": 1430,
+    "sample_count": 1235700,
+    "uncompressed_bytes": 2926282,
+    "compressed_bytes": 2368200
+  },
+  {
+    "filename": "weak-ranks-006901-007000.bin.gz",
+    "family_count": 100,
+    "trace_count": 1890,
+    "sample_count": 1597500,
+    "uncompressed_bytes": 3791410,
+    "compressed_bytes": 3055215
+  },
+  {
+    "filename": "weak-ranks-007001-007100.bin.gz",
+    "family_count": 100,
+    "trace_count": 1510,
+    "sample_count": 1286100,
+    "uncompressed_bytes": 3050676,
+    "compressed_bytes": 2457926
+  },
+  {
+    "filename": "weak-ranks-007101-007200.bin.gz",
+    "family_count": 100,
+    "trace_count": 1815,
+    "sample_count": 1511100,
+    "uncompressed_bytes": 3593476,
+    "compressed_bytes": 2898729
+  },
+  {
+    "filename": "weak-ranks-007201-007300.bin.gz",
+    "family_count": 100,
+    "trace_count": 1520,
+    "sample_count": 1291500,
+    "uncompressed_bytes": 3064552,
+    "compressed_bytes": 2472806
+  },
+  {
+    "filename": "weak-ranks-007301-007400.bin.gz",
+    "family_count": 100,
+    "trace_count": 1530,
+    "sample_count": 1269000,
+    "uncompressed_bytes": 3020270,
+    "compressed_bytes": 2440900
+  },
+  {
+    "filename": "weak-ranks-007401-007500.bin.gz",
+    "family_count": 100,
+    "trace_count": 1550,
+    "sample_count": 1322100,
+    "uncompressed_bytes": 3135450,
+    "compressed_bytes": 2528651
+  },
+  {
+    "filename": "weak-ranks-007501-007600.bin.gz",
+    "family_count": 100,
+    "trace_count": 1600,
+    "sample_count": 1359900,
+    "uncompressed_bytes": 3226272,
+    "compressed_bytes": 2593016
+  },
+  {
+    "filename": "weak-ranks-007601-007700.bin.gz",
+    "family_count": 100,
+    "trace_count": 1585,
+    "sample_count": 1342800,
+    "uncompressed_bytes": 3187150,
+    "compressed_bytes": 2571751
+  },
+  {
+    "filename": "weak-ranks-007701-007800.bin.gz",
+    "family_count": 100,
+    "trace_count": 1785,
+    "sample_count": 1521900,
+    "uncompressed_bytes": 3608720,
+    "compressed_bytes": 2916097
+  },
+  {
+    "filename": "weak-ranks-007801-007900.bin.gz",
+    "family_count": 100,
+    "trace_count": 1485,
+    "sample_count": 1277100,
+    "uncompressed_bytes": 3025826,
+    "compressed_bytes": 2452982
+  },
+  {
+    "filename": "weak-ranks-007901-008000.bin.gz",
+    "family_count": 100,
+    "trace_count": 1525,
+    "sample_count": 1299600,
+    "uncompressed_bytes": 3082602,
+    "compressed_bytes": 2491811
+  },
+  {
+    "filename": "weak-ranks-008001-008100.bin.gz",
+    "family_count": 100,
+    "trace_count": 1455,
+    "sample_count": 1231200,
+    "uncompressed_bytes": 2923166,
+    "compressed_bytes": 2369254
+  },
+  {
+    "filename": "weak-ranks-008101-008200.bin.gz",
+    "family_count": 100,
+    "trace_count": 1485,
+    "sample_count": 1267200,
+    "uncompressed_bytes": 3005100,
+    "compressed_bytes": 2428767
+  },
+  {
+    "filename": "weak-ranks-008201-008300.bin.gz",
+    "family_count": 100,
+    "trace_count": 1540,
+    "sample_count": 1308600,
+    "uncompressed_bytes": 3105010,
+    "compressed_bytes": 2501539
+  },
+  {
+    "filename": "weak-ranks-008301-008400.bin.gz",
+    "family_count": 100,
+    "trace_count": 1550,
+    "sample_count": 1323000,
+    "uncompressed_bytes": 3137250,
+    "compressed_bytes": 2536625
+  },
+  {
+    "filename": "weak-ranks-008401-008500.bin.gz",
+    "family_count": 100,
+    "trace_count": 1540,
+    "sample_count": 1282500,
+    "uncompressed_bytes": 3051250,
+    "compressed_bytes": 2459444
+  },
+  {
+    "filename": "weak-ranks-008501-008600.bin.gz",
+    "family_count": 100,
+    "trace_count": 1415,
+    "sample_count": 1198800,
+    "uncompressed_bytes": 2846172,
+    "compressed_bytes": 2314018
+  },
+  {
+    "filename": "weak-ranks-008601-008700.bin.gz",
+    "family_count": 100,
+    "trace_count": 1340,
+    "sample_count": 1144800,
+    "uncompressed_bytes": 2715542,
+    "compressed_bytes": 2205488
+  },
+  {
+    "filename": "weak-ranks-008701-008800.bin.gz",
+    "family_count": 100,
+    "trace_count": 1460,
+    "sample_count": 1231200,
+    "uncompressed_bytes": 2924492,
+    "compressed_bytes": 2376577
+  },
+  {
+    "filename": "weak-ranks-008801-008900.bin.gz",
+    "family_count": 100,
+    "trace_count": 1490,
+    "sample_count": 1256400,
+    "uncompressed_bytes": 2984464,
+    "compressed_bytes": 2422855
+  },
+  {
+    "filename": "weak-ranks-008901-009000.bin.gz",
+    "family_count": 100,
+    "trace_count": 1455,
+    "sample_count": 1233900,
+    "uncompressed_bytes": 2929018,
+    "compressed_bytes": 2367945
+  },
+  {
+    "filename": "weak-ranks-009001-009100.bin.gz",
+    "family_count": 100,
+    "trace_count": 1425,
+    "sample_count": 1224000,
+    "uncompressed_bytes": 2901082,
+    "compressed_bytes": 2361456
+  },
+  {
+    "filename": "weak-ranks-009101-009200.bin.gz",
+    "family_count": 100,
+    "trace_count": 1440,
+    "sample_count": 1224900,
+    "uncompressed_bytes": 2906672,
+    "compressed_bytes": 2360322
+  },
+  {
+    "filename": "weak-ranks-009201-009300.bin.gz",
+    "family_count": 100,
+    "trace_count": 1335,
+    "sample_count": 1135800,
+    "uncompressed_bytes": 2695736,
+    "compressed_bytes": 2188560
+  },
+  {
+    "filename": "weak-ranks-009301-009400.bin.gz",
+    "family_count": 100,
+    "trace_count": 1330,
+    "sample_count": 1142100,
+    "uncompressed_bytes": 2707512,
+    "compressed_bytes": 2209875
+  },
+  {
+    "filename": "weak-ranks-009401-009500.bin.gz",
+    "family_count": 100,
+    "trace_count": 1280,
+    "sample_count": 1098900,
+    "uncompressed_bytes": 2605286,
+    "compressed_bytes": 2102934
+  },
+  {
+    "filename": "weak-ranks-009501-009600.bin.gz",
+    "family_count": 100,
+    "trace_count": 1240,
+    "sample_count": 1053900,
+    "uncompressed_bytes": 2502140,
+    "compressed_bytes": 2022799
+  },
+  {
+    "filename": "weak-ranks-009601-009700.bin.gz",
+    "family_count": 100,
+    "trace_count": 1405,
+    "sample_count": 1217700,
+    "uncompressed_bytes": 2883002,
+    "compressed_bytes": 2352637
+  },
+  {
+    "filename": "weak-ranks-009701-009800.bin.gz",
+    "family_count": 100,
+    "trace_count": 1275,
+    "sample_count": 1088100,
+    "uncompressed_bytes": 2582014,
+    "compressed_bytes": 2101353
+  },
+  {
+    "filename": "weak-ranks-009801-009900.bin.gz",
+    "family_count": 100,
+    "trace_count": 1205,
+    "sample_count": 1028700,
+    "uncompressed_bytes": 2441156,
+    "compressed_bytes": 1981562
+  },
+  {
+    "filename": "weak-ranks-009901-010000.bin.gz",
+    "family_count": 100,
+    "trace_count": 1305,
+    "sample_count": 1111500,
+    "uncompressed_bytes": 2637594,
+    "compressed_bytes": 2147517
+  },
+  {
+    "filename": "weak-ranks-010001-010100.bin.gz",
+    "family_count": 100,
+    "trace_count": 1210,
+    "sample_count": 1017000,
+    "uncompressed_bytes": 2418458,
+    "compressed_bytes": 1979252
+  },
+  {
+    "filename": "weak-ranks-010101-010200.bin.gz",
+    "family_count": 100,
+    "trace_count": 1215,
+    "sample_count": 1031400,
+    "uncompressed_bytes": 2449322,
+    "compressed_bytes": 1991893
+  },
+  {
+    "filename": "weak-ranks-010201-010300.bin.gz",
+    "family_count": 100,
+    "trace_count": 1210,
+    "sample_count": 1038600,
+    "uncompressed_bytes": 2463240,
+    "compressed_bytes": 2001285
+  },
+  {
+    "filename": "weak-ranks-010301-010400.bin.gz",
+    "family_count": 100,
+    "trace_count": 1130,
+    "sample_count": 953100,
+    "uncompressed_bytes": 2266022,
+    "compressed_bytes": 1835532
+  },
+  {
+    "filename": "weak-ranks-010401-010500.bin.gz",
+    "family_count": 100,
+    "trace_count": 1280,
+    "sample_count": 1096200,
+    "uncompressed_bytes": 2600070,
+    "compressed_bytes": 2118909
+  },
+  {
+    "filename": "weak-ranks-010501-010600.bin.gz",
+    "family_count": 100,
+    "trace_count": 1160,
+    "sample_count": 990900,
+    "uncompressed_bytes": 2351716,
+    "compressed_bytes": 1916538
+  },
+  {
+    "filename": "weak-ranks-010601-010700.bin.gz",
+    "family_count": 100,
+    "trace_count": 1130,
+    "sample_count": 964800,
+    "uncompressed_bytes": 2290220,
+    "compressed_bytes": 1856732
+  },
+  {
+    "filename": "weak-ranks-010701-010800.bin.gz",
+    "family_count": 100,
+    "trace_count": 1105,
+    "sample_count": 947700,
+    "uncompressed_bytes": 2248566,
+    "compressed_bytes": 1838573
+  },
+  {
+    "filename": "weak-ranks-010801-010900.bin.gz",
+    "family_count": 100,
+    "trace_count": 1110,
+    "sample_count": 931500,
+    "uncompressed_bytes": 2216284,
+    "compressed_bytes": 1802325
+  },
+  {
+    "filename": "weak-ranks-010901-011000.bin.gz",
+    "family_count": 100,
+    "trace_count": 1065,
+    "sample_count": 904500,
+    "uncompressed_bytes": 2148952,
+    "compressed_bytes": 1752810
+  },
+  {
+    "filename": "weak-ranks-011001-011100.bin.gz",
+    "family_count": 100,
+    "trace_count": 1080,
+    "sample_count": 927900,
+    "uncompressed_bytes": 2201152,
+    "compressed_bytes": 1792484
+  },
+  {
+    "filename": "weak-ranks-011101-011200.bin.gz",
+    "family_count": 100,
+    "trace_count": 1115,
+    "sample_count": 954900,
+    "uncompressed_bytes": 2265798,
+    "compressed_bytes": 1857803
+  },
+  {
+    "filename": "weak-ranks-011201-011300.bin.gz",
+    "family_count": 100,
+    "trace_count": 1085,
+    "sample_count": 922500,
+    "uncompressed_bytes": 2191230,
+    "compressed_bytes": 1773762
+  },
+  {
+    "filename": "weak-ranks-011301-011400.bin.gz",
+    "family_count": 100,
+    "trace_count": 1085,
+    "sample_count": 909000,
+    "uncompressed_bytes": 2163456,
+    "compressed_bytes": 1757399
+  },
+  {
+    "filename": "weak-ranks-011401-011500.bin.gz",
+    "family_count": 100,
+    "trace_count": 1105,
+    "sample_count": 944100,
+    "uncompressed_bytes": 2241206,
+    "compressed_bytes": 1831459
+  },
+  {
+    "filename": "weak-ranks-011501-011600.bin.gz",
+    "family_count": 100,
+    "trace_count": 1075,
+    "sample_count": 906300,
+    "uncompressed_bytes": 2155424,
+    "compressed_bytes": 1753971
+  },
+  {
+    "filename": "weak-ranks-011601-011700.bin.gz",
+    "family_count": 100,
+    "trace_count": 1055,
+    "sample_count": 917100,
+    "uncompressed_bytes": 2172704,
+    "compressed_bytes": 1784712
+  },
+  {
+    "filename": "weak-ranks-011701-011800.bin.gz",
+    "family_count": 100,
+    "trace_count": 1040,
+    "sample_count": 896400,
+    "uncompressed_bytes": 2125724,
+    "compressed_bytes": 1719207
+  },
+  {
+    "filename": "weak-ranks-011801-011900.bin.gz",
+    "family_count": 100,
+    "trace_count": 1030,
+    "sample_count": 894600,
+    "uncompressed_bytes": 2119678,
+    "compressed_bytes": 1739299
+  },
+  {
+    "filename": "weak-ranks-011901-012000.bin.gz",
+    "family_count": 100,
+    "trace_count": 1045,
+    "sample_count": 900900,
+    "uncompressed_bytes": 2136626,
+    "compressed_bytes": 1738444
+  },
+  {
+    "filename": "weak-ranks-012001-012100.bin.gz",
+    "family_count": 100,
+    "trace_count": 1040,
+    "sample_count": 882000,
+    "uncompressed_bytes": 2096300,
+    "compressed_bytes": 1710555
+  },
+  {
+    "filename": "weak-ranks-012101-012200.bin.gz",
+    "family_count": 100,
+    "trace_count": 1020,
+    "sample_count": 866700,
+    "uncompressed_bytes": 2059562,
+    "compressed_bytes": 1684261
+  },
+  {
+    "filename": "weak-ranks-012201-012300.bin.gz",
+    "family_count": 100,
+    "trace_count": 1010,
+    "sample_count": 857700,
+    "uncompressed_bytes": 2038426,
+    "compressed_bytes": 1662342
+  },
+  {
+    "filename": "weak-ranks-012301-012400.bin.gz",
+    "family_count": 100,
+    "trace_count": 1025,
+    "sample_count": 867600,
+    "uncompressed_bytes": 2062588,
+    "compressed_bytes": 1672943
+  },
+  {
+    "filename": "weak-ranks-012401-012500.bin.gz",
+    "family_count": 100,
+    "trace_count": 1040,
+    "sample_count": 892800,
+    "uncompressed_bytes": 2118446,
+    "compressed_bytes": 1735200
+  },
+  {
+    "filename": "weak-ranks-012501-012600.bin.gz",
+    "family_count": 100,
+    "trace_count": 1015,
+    "sample_count": 856800,
+    "uncompressed_bytes": 2037688,
+    "compressed_bytes": 1665645
+  },
+  {
+    "filename": "weak-ranks-012601-012700.bin.gz",
+    "family_count": 100,
+    "trace_count": 1000,
+    "sample_count": 846000,
+    "uncompressed_bytes": 2011652,
+    "compressed_bytes": 1641875
+  },
+  {
+    "filename": "weak-ranks-012701-012800.bin.gz",
+    "family_count": 100,
+    "trace_count": 1010,
+    "sample_count": 869400,
+    "uncompressed_bytes": 2062638,
+    "compressed_bytes": 1694527
+  },
+  {
+    "filename": "weak-ranks-012801-012900.bin.gz",
+    "family_count": 100,
+    "trace_count": 1005,
+    "sample_count": 871200,
+    "uncompressed_bytes": 2065088,
+    "compressed_bytes": 1688391
+  },
+  {
+    "filename": "weak-ranks-012901-013000.bin.gz",
+    "family_count": 100,
+    "trace_count": 1005,
+    "sample_count": 866700,
+    "uncompressed_bytes": 2055762,
+    "compressed_bytes": 1682432
+  },
+  {
+    "filename": "weak-ranks-013001-013100.bin.gz",
+    "family_count": 100,
+    "trace_count": 1000,
+    "sample_count": 841500,
+    "uncompressed_bytes": 2002486,
+    "compressed_bytes": 1637757
+  },
+  {
+    "filename": "weak-ranks-013101-013200.bin.gz",
+    "family_count": 100,
+    "trace_count": 1000,
+    "sample_count": 849600,
+    "uncompressed_bytes": 2019342,
+    "compressed_bytes": 1650758
+  },
+  {
+    "filename": "weak-ranks-013201-013272.bin.gz",
+    "family_count": 72,
+    "trace_count": 720,
+    "sample_count": 616500,
+    "uncompressed_bytes": 1463756,
+    "compressed_bytes": 1197521
+  }
+]

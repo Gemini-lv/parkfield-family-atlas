@@ -1,0 +1,10 @@
+.evidence { display:flex; flex-wrap:wrap; gap:4px; margin-top:7px; }
+.evidence span, .event-evidence span { display:inline-block; border:1px solid var(--line); border-radius:999px; padding:2px 6px; background:#f3f5f4; color:var(--muted); font-size:.68rem; line-height:1.35; }
+.evidence-repeater span { border-color:#c89e98; background:var(--red2); color:#7c201a; }
+.evidence-catalog span:first-child { border-color:#89aeb9; background:var(--blue2); color:var(--blue); }
+.evidence-unassociated span:last-child { border-style:dashed; }
+.matching-note { margin-top:7px; max-width:720px; color:var(--muted); font-size:.73rem; line-height:1.4; }
+.event-evidence { display:flex; flex-wrap:wrap; gap:4px; margin-top:4px; }
+.event-evidence span { font-size:.65rem; }
+.legend-item label { align-items:flex-start; }
+.family-list th:nth-child(5), .family-list td:nth-child(5) { min-width:150px; }

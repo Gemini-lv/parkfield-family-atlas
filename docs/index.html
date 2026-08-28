@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Search and inspect ten years of cross-station Parkfield repeating and neighboring earthquake families with real aligned waveforms.">
+  <meta property="og:title" content="Parkfield Family Atlas">
+  <meta property="og:description" content="A ten-year visual atlas of exploratory and conservatively validated cross-station waveform families.">
+  <title>Parkfield Family Atlas</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="catalog-evidence.css?v=1">
+  <link rel="stylesheet" href="loading.css?v=1">
+</head>
+<body>
+  <div id="global-loading" class="loading-shell loading-global" role="status" aria-live="polite" aria-atomic="true">
+    <div class="loading-signal" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="loading-copy"><h2>Loading family atlas…</h2><p class="loading-stage">Downloading and decoding the family index</p><p class="loading-elapsed">Elapsed: 0 s</p><p class="loading-reassurance">The initial load may take 10–60 seconds, depending on network speed.</p></div>
+  </div>
+  <header class="masthead">
+    <div class="eyebrow">2004–2014 · Five stations · 20 Hz</div>
+    <h1>Parkfield Family Atlas</h1>
+    <p>Explore ten years of cross-station waveform families produced by a deterministic, catalog-independent signal-discovery workflow. This is not a conventional machine-learning model or supervised learning, does not use neural-network classification, and does not require labeled earthquake examples for training.</p>
+    <div id="summary" class="summary" aria-live="polite">Loading atlas metadata…</div>
+  </header>
+  <main>
+    <section class="controls" aria-label="Family search and filters">
+      <div class="constraint-switch" role="group" aria-label="Constraint population">
+        <button class="constraint active" data-constraint="weak">Exploratory <small>higher-recall result population</small></button>
+        <button class="constraint" data-constraint="strong">Conservative <small>more stringently validated population</small></button>
+      </div>
+      <div class="filter-grid">
+        <label>Family / source ID<input id="text-filter" type="search" placeholder="W001234 or F3154"></label>
+        <label>Event ID<input id="event-filter" inputmode="numeric" placeholder="e.g. 1508225"></label>
+        <label>UTC year / month / date<input id="date-filter" placeholder="2004-09 or 2004-09-28"></label>
+        <label>Minimum similarity score<input id="similarity-filter" type="number" min="0" max="1" step="0.01" placeholder="0.80"></label>
+        <label>Minimum events<input id="size-filter" type="number" min="2" step="1" placeholder="2"></label>
+        <label>Minimum stations<input id="station-filter" type="number" min="1" max="5" step="1" placeholder="2"></label>
+        <label>Data coverage<select id="gaps-filter"><option value="all">All</option><option value="complete">Five-station complete</option><option value="missing">Has missing traces</option></select></label>
+        <label>Sort<select id="sort-filter"><option value="rank">Published rank</option><option value="score-desc">Similarity score</option><option value="time-asc">First event UTC</option><option value="size-desc">Family size</option></select></label>
+      </div>
+      <div class="control-row">
+        <button id="random-button" class="primary">Random family from results</button>
+        <button id="reset-button">Reset filters</button>
+        <span id="result-count" class="result-count"></span>
+      </div>
+    </section>
+    <section class="workspace">
+      <aside class="family-list" aria-label="Matching families">
+        <table>
+          <thead><tr><th>Rank</th><th>Family</th><th>n</th><th>Similarity</th><th>Catalog evidence</th><th>First UTC</th></tr></thead>
+          <tbody id="family-rows"></tbody>
+        </table>
+        <nav class="pager" aria-label="Result pages"><button id="previous-page">Previous</button><span id="page-label"></span><button id="next-page">Next</button></nav>
+      </aside>
+      <article class="viewer" id="viewer">
+        <div class="empty-state"><div class="signal-mark">∿</div><h2>Select a family</h2><p>Five fixed-UTC station panels will appear here. The anchor is black; every other event is red. One consensus shift is reused across all stations.</p></div>
+      </article>
+    </section>
+  </main>
+  <footer><p><strong>This is a results-only release.</strong> The workflow is deterministic and catalog-independent; it is not a conventional machine-learning model, is not supervised learning, and does not use neural-network classification. Catalog labels are post-detection validation metadata. Missing panels mean missing or partial continuous data at that fixed UTC.</p></footer>
+  <script type="module" src="js/app.js?v=4"></script>
+</body>
+</html>
