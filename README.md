@@ -10,11 +10,11 @@ The atlas was produced by a deterministic, catalog-independent signal-discovery 
 
 This is intentionally a results-only release. Implementation details are withheld while the associated scientific study is in preparation. The repository therefore does not include discovery code, training code, internal intermediate products, parameter-selection records, or engineering notes.
 
-## Published result sets
+## Published evidence views
 
-- **Exploratory:** the higher-recall population for broad visual inspection.
-- **Conservative:** the more stringently validated population for higher-confidence inspection.
-- **Broad N:** the complete relaxed neighboring-event population. Each retained relation is supported at at least two stations, has a displayed median similarity of at least `0.50`, and has no more than `1.0 s` of inter-station timing spread. This tier can include nearby earthquakes whose waveforms are similar but are not strict repeaters.
+- **Strong evidence:** the original conservative population plus 11,784 strong waveform cores promoted from Broad N. A promoted non-anchor member requires at least three supporting stations, median high-energy CC of at least `0.85`, at least three station CC values of at least `0.80`, and no more than `0.25 s` of station-lag spread.
+- **Weak evidence:** the original exploratory population plus 4,672 Broad-derived weak extensions. These retain every member that passes the shared two-station CC ≥`0.70` and lag-spread ≤`0.50 s` waveform check when the extension contains evidence not already represented by its strong core.
+- **Unverified:** 10,685 Broad-derived candidate subsets containing only the anchor and members that failed the shared waveform-residual check. They are retained for auditability and are not presented as confirmed repeaters.
 
 These names describe result populations, not machine-learning classes. Broad N now displays two separate quantities: the discovery-stage similarity used to rank the community, and a post-alignment waveform CC computed after residual alignment against the fixed-UTC traces. Their implementation and the discovery-stage representation are not disclosed here.
 
@@ -28,7 +28,7 @@ Broad N release `v2` checks the actual station waveforms after discovery. For ea
 
 Members that do not pass the shared-shift check retain the original graph shift and are visibly labelled `graph shift only`. A high discovery similarity is therefore no longer presented as proof that the fixed-UTC waveforms have been successfully aligned.
 
-Broad N entries are labeled `N only`, `also R`, and/or `also strong` according to whether at least two of their events also occur together in an exploratory or conservative family. Broad N is browser-only: its fixed-UTC waveforms are loaded on demand from the companion [waveform-data repository](https://github.com/Gemini-lv/parkfield-family-atlas-waveforms), and no Broad N PDFs are published.
+Promoted entries retain the original Broad N identifier and are labelled `promoted from Broad N`. Their fixed-UTC waveforms are loaded on demand from the companion [waveform-data repository](https://github.com/Gemini-lv/parkfield-family-atlas-waveforms), and no Broad-derived PDFs are published. The original 21,120 Broad N source communities remain recoverable from the versioned `v2` data release; the default atlas no longer treats Broad N as a final evidence class.
 
 ## Catalog annotations
 

@@ -1,8 +1,14 @@
 {
   "format": "parkfield-family-atlas-results-v1",
-  "weakFamilyCount": 13269,
-  "strongFamilyCount": 14999,
-  "broadCommunityCount": 21120,
+  "weakFamilyCount": 17941,
+  "strongFamilyCount": 26783,
+  "broadCommunityCount": 10685,
+  "originalWeakFamilyCount": 13269,
+  "originalStrongFamilyCount": 14999,
+  "sourceBroadFamilyCount": 21120,
+  "promotedStrongCoreCount": 11784,
+  "promotedWeakExtensionCount": 4672,
+  "unverifiedCandidateCount": 10685,
   "broadMembershipCount": 90584,
   "broadNOnlyCount": 10815,
   "broadAlsoRCount": 10305,
@@ -11,7 +17,7 @@
   "stationCount": 5,
   "sampleRateHz": 20,
   "traceSeconds": 45,
-  "weakDescription": "Higher-recall exploratory result population.",
-  "strongDescription": "More stringently validated conservative result population.",
-  "broadDescription": "Complete relaxed two-station neighboring-event population; browser waveforms only."
+  "weakDescription": "Original exploratory families plus waveform-validated Broad-derived weak extensions.",
+  "strongDescription": "Original conservative families plus waveform-validated Broad-derived strong cores.",
+  "broadDescription": "Only Broad-derived members that failed the shared waveform-residual check."
 }

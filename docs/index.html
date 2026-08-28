@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Search and inspect ten years of cross-station Parkfield repeating and neighboring earthquake families with real aligned waveforms.">
   <meta property="og:title" content="Parkfield Family Atlas">
-  <meta property="og:description" content="A ten-year visual atlas of broad, exploratory, and conservatively validated cross-station waveform families.">
+  <meta property="og:description" content="A ten-year visual atlas of strong, weak, and unverified cross-station waveform families.">
   <title>Parkfield Family Atlas</title>
   <link rel="stylesheet" href="styles.css?v=3">
   <link rel="stylesheet" href="catalog-evidence.css?v=1">
@@ -37,9 +37,9 @@
         <nav class="pager" aria-label="Result pages"><button id="previous-page">Previous</button><span id="page-label"></span><button id="next-page">Next</button></nav>
         <section class="controls" aria-label="Family search and filters">
           <div class="constraint-switch" role="group" aria-label="Constraint population">
-            <button class="constraint active" data-constraint="weak">Exploratory <small>higher-recall result population</small></button>
-            <button class="constraint" data-constraint="strong">Conservative <small>more stringently validated population</small></button>
-            <button class="constraint" data-constraint="broad">Broad N <small>two-station neighboring communities</small></button>
+            <button class="constraint active" data-constraint="weak">Weak evidence <small>exploratory plus Broad-derived weak extensions</small></button>
+            <button class="constraint" data-constraint="strong">Strong evidence <small>conservative plus Broad-derived strong cores</small></button>
+            <button class="constraint" data-constraint="broad">Unverified <small>Broad members that failed waveform consensus</small></button>
           </div>
           <div class="filter-grid">
             <label>Family / source ID<input id="text-filter" type="search" placeholder="W001234 or F3154"></label>
@@ -65,6 +65,6 @@
     </section>
   </main>
   <footer><p><strong>This is a results-only release.</strong> The workflow is deterministic and catalog-independent; it is not a conventional machine-learning model, is not supervised learning, and does not use neural-network classification. Catalog labels are post-detection validation metadata. Missing panels mean missing or partial continuous data at that fixed UTC.</p></footer>
-  <script type="module" src="js/app.js?v=7"></script>
+  <script type="module" src="js/app.js?v=8"></script>
 </body>
 </html>

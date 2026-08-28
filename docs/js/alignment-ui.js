@@ -11,3 +11,19 @@ export function alignmentRefinementView(refinement = null) {
     warning: complete ? '' : `${Math.max(0, total - reliable)} members did not pass the shared cross-station shift check; their original graph shift is retained.`,
   };
 }
+
+export function familyEvidenceTierView(family) {
+  const evidence = family?.populationEvidence ?? {};
+  const tier = evidence.evidenceTier;
+  const labels = {
+    strong:'Strong waveform family',
+    weak:'Weak waveform family',
+    unverified:'Unverified Broad candidate',
+  };
+  const fallback = family?.constraint === 'strong' ? 'Conservative family' : family?.constraint === 'broad' ? 'Broad N community' : 'Exploratory family';
+  return {
+    tier: tier ?? family?.constraint ?? 'weak',
+    label: labels[tier] ?? fallback,
+    provenance: evidence.sourcePopulation === 'broad' ? `promoted from Broad N ${evidence.sourceBroadFamilyId ?? ''}`.trim() : '',
+  };
+}
