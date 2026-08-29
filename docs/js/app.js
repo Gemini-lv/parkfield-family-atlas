@@ -6,6 +6,7 @@ import {buildPlotModel, eventPalette, renderFamily} from './viewer.js';
 import {eventEvidenceSummary, familyEvidenceSummary} from './catalog-evidence.js';
 import {clearLoadingElement, startLoadingTimer} from './loading-ui.js';
 import {alignmentRefinementView, familyEvidenceTierView} from './alignment-ui.js';
+import {buildAtlasSummaryHtml} from './summary-ui.js';
 
 const state = {...parseUrlState(), page:0, aligned:true, scaling:'trace', visibleEvents:null, zoom:{minimum:-10,maximum:35}};
 const pageSize=50; let datasets={weak:[],strong:[],broad:[]}; let currentTraces=[];
@@ -32,7 +33,7 @@ async function initialise(){
     showLoadError(error);
     return;
   }
-  $('#summary').innerHTML=`<div><strong>${Number(summary.promotedStrongCoreCount??0).toLocaleString()}</strong><span>Broad-derived strong cores</span></div><div><strong>${Number(summary.promotedWeakExtensionCount??0).toLocaleString()}</strong><span>Broad-derived weak extensions</span></div><div><strong>${Number(summary.unverifiedCandidateCount??0).toLocaleString()}</strong><span>Unverified Broad candidates</span></div><div><strong>${Number(summary.eventCount??0).toLocaleString()}</strong><span>source memberships</span></div><div><strong>5</strong><span>fixed-UTC stations</span></div>`;
+  $('#summary').innerHTML=buildAtlasSummaryHtml(summary);
   for(const [key,input] of Object.entries(controls)){input.value=state[key]??'';input.addEventListener('input',()=>{state[key]=input.value;state.page=0;refresh()});input.addEventListener('change',()=>{state[key]=input.value;state.page=0;refresh()})}
   document.querySelectorAll('.constraint').forEach(button=>button.addEventListener('click',async()=>{state.constraint=button.dataset.constraint;state.page=0;state.family='';const label=constraintLabel(state.constraint).toLowerCase();$('#result-count').textContent=`Loading ${label} index…`;beginGlobalLoading(label);try{await ensureDataset(state.constraint);refresh();endGlobalLoading()}catch(error){showLoadError(error)}}));
   $('#random-button').addEventListener('click',()=>{const family=randomFamily(results());if(family)selectFamily(family)});
