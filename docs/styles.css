@@ -108,7 +108,7 @@ footer { padding: 26px clamp(22px, 6vw, 96px); background: #e7e9e4; color: var(-
 @media (max-width: 600px) {
   .masthead { padding: 16px; gap: 10px; }
   .masthead h1 { font-size: 2.05rem; }
-  .masthead p { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; font-size: .82rem; }
+  .masthead p { display: block; width: 100%; max-height: 4.05em; overflow: hidden; font-size: .82rem; line-height: 1.35; word-break: normal; overflow-wrap: normal; }
   .summary { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 14px; width: 100%; }
   .summary strong { font-size: 1rem; }
   .summary span { font-size: .59rem; line-height: 1.25; }
