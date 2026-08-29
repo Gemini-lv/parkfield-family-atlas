@@ -7,7 +7,7 @@
   <meta property="og:title" content="Parkfield Family Atlas">
   <meta property="og:description" content="A ten-year visual atlas of strong, weak, and unverified cross-station waveform families.">
   <title>Parkfield Family Atlas</title>
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=4">
   <link rel="stylesheet" href="catalog-evidence.css?v=1">
   <link rel="stylesheet" href="loading.css?v=1">
 </head>
@@ -26,7 +26,7 @@
   </header>
   <main>
     <section class="workspace">
-      <div class="family-column">
+      <div class="family-column" id="family-column">
         <aside class="family-list" aria-label="Matching families">
         <div class="family-table-scroll">
           <table>
@@ -60,11 +60,12 @@
         </aside>
       </div>
       <article class="viewer" id="viewer">
+        <button id="back-to-results" class="back-to-results" type="button">↑ Back to families</button>
         <div class="empty-state"><div class="signal-mark">∿</div><h2>Select a family</h2><p>Five fixed-UTC station panels will appear here. The anchor is black; every other event is red. One consensus shift is reused across all stations.</p></div>
       </article>
     </section>
   </main>
   <footer><p><strong>This is a results-only release.</strong> The workflow is deterministic and catalog-independent; it is not a conventional machine-learning model, is not supervised learning, and does not use neural-network classification. Catalog labels are post-detection validation metadata. Missing panels mean missing or partial continuous data at that fixed UTC.</p></footer>
-  <script type="module" src="js/app.js?v=9"></script>
+  <script type="module" src="js/app.js?v=10"></script>
 </body>
 </html>
